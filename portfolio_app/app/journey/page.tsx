@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Journey — Yash Mishra", descriptio
 export default function JourneyPage() {
   return (
     <main>
-      <PageHero kicker="Journey" title="Internships to" accent="live platforms." sub="Pick any stop on the timeline to see what I did there — from my first web development internship to leading products with real users. Newest first." />
+      <PageHero kicker="Journey" title="Internships to" accent="live platforms." sub="From my first web development internship to leading live platforms with real users. Each stop shows what I actually built there, the stack I used, and what it taught me. Newest first." />
       <section className="mx-auto max-w-5xl px-6 pb-24"><Journey /></section>
       <section className="relative overflow-hidden bg-deep px-6 py-20 text-white">
         <div className="blob -right-20 top-10 h-96 w-96 bg-brand" style={{ opacity: 0.3 }} />

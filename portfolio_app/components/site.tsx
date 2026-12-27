@@ -38,13 +38,18 @@ export function Header() {
         {NAV.map(([l, h]) => <Link key={h} href={h} onClick={() => setOpen(false)} className={active(h) ? "text-sky-300" : ""}>{l}</Link>)}
         <a href={P.resume} onClick={() => setOpen(false)} className="rounded-full bg-brand px-6 py-3 text-lg">Resume ↓</a>
       </div>
+      <nav aria-label="Pages" className="fixed inset-x-3 bottom-3 z-[55] flex items-center justify-between rounded-full border border-white/60 bg-white/85 p-1.5 shadow-[0_12px_40px_rgba(12,17,29,.18)] backdrop-blur-xl md:hidden">
+        {NAV.map(([l, h]) => (
+          <Link key={h} href={h} aria-current={active(h) ? "page" : undefined} className={`rounded-full px-2.5 py-2 text-[11px] font-bold transition ${active(h) ? "bg-ink text-white" : "text-ink/70"}`}>{l}</Link>
+        ))}
+      </nav>
     </>
   );
 }
 
 export function Footer() {
   return (
-    <footer className="border-t border-ink/10 bg-white px-6 py-10">
+    <footer className="border-t border-ink/10 bg-white px-6 pb-24 pt-10 md:pb-10">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 text-sm text-ink/60 md:flex-row">
         <p className="font-bold text-ink">YM · {P.name}</p>
         <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2">
@@ -99,9 +104,9 @@ export function Stats() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-16">
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        {METRICS.map(([n, label]) => (
+        {METRICS.map(([n, label, disp]) => (
           <div key={label} className="rv rounded-3xl border border-ink/10 bg-white p-6 shadow-[0_14px_40px_rgba(12,17,29,.06)] transition hover:-translate-y-1 hover:border-brand/40">
-            <div className="text-4xl font-extrabold text-brand md:text-5xl"><CountUp to={n} suffix="+" /></div>
+            <div className="text-4xl font-extrabold text-brand md:text-5xl"><CountUp to={n} suffix={disp.includes("+") ? "+" : ""} /></div>
             <p className="mt-2 text-sm font-bold leading-snug text-ink/70">{label}</p>
           </div>
         ))}
@@ -117,7 +122,7 @@ export function FeaturedWork() {
       <div className="relative mx-auto max-w-6xl px-6">
         <div className="rv mb-4"><Pill dark>Selected work</Pill></div>
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="rv max-w-xl text-4xl font-extrabold leading-tight md:text-5xl">Products people can <span className="text-shine">actually use.</span></h2>
+          <div><h2 className="rv max-w-xl text-4xl font-extrabold leading-tight md:text-5xl">Products people can <span className="text-shine">actually use.</span></h2><p className="rv mt-4 max-w-xl leading-relaxed text-white/65">Every project below is real and reachable — live platforms with real users, shown with real screenshots. Open a case study for the problem, my role, how I built it, the architecture, and the result.</p></div>
           <Link href="/work" className="rv rounded-full bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-brand hover:text-white">All projects →</Link>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -129,7 +134,7 @@ export function FeaturedWork() {
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-extrabold">{p.title}</h3>
-                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/65">{p.what}</p>
+                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/65">{p.what}</p><p className="mt-3 flex items-start gap-2 text-sm font-bold text-green-300"><i className="live-dot mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-green-400" />{p.outcome}</p>
                 <div className="mt-4 flex flex-wrap gap-2">{p.stack.slice(0, 4).map((s) => <span key={s} className="rounded-md bg-white/10 px-2 py-1 font-mono text-[10px]">{s}</span>)}</div>
                 <p className="mt-5 text-sm font-bold text-sky-300">View case study →</p>
               </div>
@@ -183,7 +188,7 @@ export function ServicesGrid() {
     <section className="mx-auto max-w-6xl px-6 py-20">
       <div className="rv mb-4"><Pill>What I do</Pill></div>
       <h2 className="rv max-w-2xl text-4xl font-extrabold leading-tight md:text-5xl">One person, <span className="text-shine">whole product.</span></h2>
-      <p className="rv mt-4 max-w-xl text-ink/65">Database to interface to AI to deployment — I own the full path, so nothing falls between teams.</p>
+      <p className="rv mt-4 max-w-2xl leading-relaxed text-ink/65">Database design, APIs, interfaces, AI features, desktop companions and deployment — I own the full path of a product, so nothing falls between teams and every layer is built to fit the next.</p>
       <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {SERVICES.map((s, i) => (
           <div key={s.t} className="rv group rounded-3xl border border-ink/10 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_20px_50px_rgba(0,85,255,.12)]">

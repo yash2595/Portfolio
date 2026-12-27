@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Contact — Yash Mishra", descriptio
 export default function ContactPage() {
   return (
     <main>
-      <PageHero kicker="Contact" title="Let's build something" accent="great." sub="Hiring for an AI or full-stack role, or have a product idea? Send a message below — it lands straight in my inbox, and I reply myself." />
+      <PageHero kicker="Contact" title="Let's build something" accent="great." sub="Hiring for an AI or full-stack role, planning a product, or want to collaborate? Send a message below — it lands straight in my inbox and I reply myself, usually within a day. Email and WhatsApp are fastest." />
       <Contact />
     </main>
   );

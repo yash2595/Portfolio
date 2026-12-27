@@ -8,11 +8,11 @@ type Group = { title?: string; items: string[] };
 type Block = { title: string; sub: string; hue: number; icon: string; groups: Group[]; span?: string };
 
 const BLOCKS: Block[] = [
-  { title: "Full Stack Development", sub: "From the interface a user touches to the API and database behind it.", hue: 212, icon: "</>", span: "lg:col-span-2", groups: [{ title: "Frontend", items: get("Frontend") }, { title: "Backend & databases", items: get("Backend & databases") }] },
-  { title: "AI Engineering", sub: "LLM-powered features and conversational AI that understands intent.", hue: 272, icon: "AI", groups: [{ items: get("AI engineering") }] },
-  { title: "Cloud & deploy", sub: "Shipping to AWS and Vercel.", hue: 28, icon: "☁", groups: [{ items: get("Cloud & deploy") }] },
-  { title: "Languages & CS", sub: "Core languages and fundamentals.", hue: 340, icon: "{ }", groups: [{ items: get("Languages & CS") }] },
-  { title: "Tooling", sub: "Testing and workflow tools.", hue: 170, icon: "⚙", groups: [{ items: get("Tooling") }] },
+  { title: "Full Stack Development", sub: "The complete product path: React and Next.js interfaces, Laravel and Node APIs, MySQL, MongoDB and PostgreSQL databases — the stack behind MyLAT and the HRMS.", hue: 212, icon: "</>", span: "lg:col-span-2", groups: [{ title: "Frontend", items: get("Frontend") }, { title: "Backend & databases", items: get("Backend & databases") }] },
+  { title: "AI Engineering", sub: "LLM integration, RAG knowledge search, multi-agent workflows and Hinglish voice AI — the brain inside Saarthi and Shopping Plugin AI.", hue: 272, icon: "AI", groups: [{ items: get("AI engineering") }] },
+  { title: "Cloud & deploy", sub: "Electron desktop companions, AWS and Vercel deployments, Hostinger production hosting and GitHub Pages — shipping to real domains with real users.", hue: 28, icon: "☁", groups: [{ items: get("Cloud & deploy") }] },
+  { title: "Languages & CS", sub: "JavaScript, TypeScript, PHP, Python, Java and SQL, grounded in DSA, OOP and DBMS fundamentals from my B.Tech at IMS.", hue: 340, icon: "{ }", groups: [{ items: get("Languages & CS") }] },
+  { title: "Tooling", sub: "Git and GitHub workflow, Postman API testing, and Playwright end-to-end checks on the real user path before anything ships.", hue: 170, icon: "⚙", groups: [{ items: get("Tooling") }] },
 ];
 
 function Card({ b }: { b: Block }) {

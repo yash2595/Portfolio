@@ -24,37 +24,42 @@ export const METRICS: [number, string, string][] = [[1000, "Users on MyLAT", "1,
 
 export const ROLES = ["AI + Full-Stack Developer", "Laravel · React · Electron", "PHP · MySQL · Node.js", "LLM · RAG · Voice AI Builder"];
 
-export type Project = { slug: string; title: string; tag: string; kind: "exam" | "chat" | "chart" | "grid"; hue: number; what: string; points: string[]; stack: string[]; live?: string; code?: string; shot?: string };
+export type Project = { slug: string; title: string; tag: string; kind: "exam" | "chat" | "chart" | "grid"; hue: number; what: string; outcome: string; points: string[]; stack: string[]; live?: string; code?: string; shot?: string };
 
 export const PROJECTS: Project[] = [
   {
     slug: "mylat", title: "MyLAT", tag: "Live product · Ed-tech · 1,000+ users", kind: "exam", hue: 222, live: "https://mylatindia.com/", shot: MYLAT_SHOT,
-    what: "Level Assessment Test platform I built and led. A student pays the fee, books a batch slot, takes one 60-minute, 100-question test, and instantly gets a verified Level 1–5 with a QR-verifiable certificate — then placement matching by level.",
-    points: ["1,000+ users handled on the live platform", "100-question timed exam, server-side timer and autosave", "Instant level result with QR-verifiable certificate"],
+    what: "A complete Level Assessment Test platform that I built and led from concept to live product. The flow is simple for the student and strict underneath: pay the fee, choose a batch and slot, sit one 60-minute, 100-question test, and receive a verified Level 1–5 result with a QR-verifiable certificate the moment the test ends. Employers then match candidates by proven level instead of unverified claims on a resume.",
+    outcome: "1,000+ users assessed and certified on the live platform",
+    points: ["End-to-end flow: fee, batch/slot booking, exam, instant result, certificate", "100-question timed exam with a server-side timer, autosave and resume safety", "Instant Level 1–5 scoring with a QR-verifiable certificate anyone can check", "Admin flows for batches, slots, results and candidate records"],
     stack: ["PHP 8.2", "MySQL", "Modular Architecture", "QR Certificates"],
   },
   {
     slug: "hrms", title: "HRMS · E2V Workforce", tag: "Live product · Enterprise HRMS", kind: "grid", hue: 160, live: "https://hrms.e2vllp.com/", shot: HRMS_SHOT,
-    what: "Employee workflow tracking platform running live for a real company. Five role portals — Admin, Manager, Team Leader, HR and Employee — with a desktop companion that tracks work only between clock-in and clock-out. No screenshots, ever.",
-    points: ["Geofenced login and clock-in inside office hours, WFH approvals", "Retroactive idle tracking, overtime approvals, monthly TCR reports", "Onboarding with document upload, policy acknowledgement, Drive sync"],
+    what: "An enterprise HRMS and employee workflow tracking platform running live for a real company on its own domain. Five role-based portals — Admin, Manager, Team Leader, HR and Employee — run the full working day in one system: onboarding, attendance, tasks, leave, overtime, approvals and monthly work reports. A paired Electron desktop companion tracks work strictly between clock-in and clock-out. There are no screenshots and no screen recording, ever — only keyboard/mouse activity.",
+    outcome: "Live in production, running a real company's daily workflow",
+    points: ["Five role portals with hierarchy-safe visibility and no self-approval anywhere", "Geofenced login and clock-in during office hours, with manager-approved WFH", "Retroactive idle tracking (full idle counted after 5 minutes), disconnect time bucketed honestly", "Overtime to the team leader with the logout report; monthly TCR compiled to Excel/PDF", "Onboarding with document upload, policy acknowledgement and Google Drive sync", "Biometric attendance import (easy TimePro Excel) with duplicate-safe preview"],
     stack: ["Laravel", "React", "Electron", "MySQL"],
   },
   {
     slug: "saarthi", title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, live: "https://saarthi-mantrasetu.vercel.app/", shot: SAARTHI_SHOT,
-    what: "My main personal project: a Hinglish voice-first AI companion that talks the way people actually talk. It greets you, narrates what it understood, what it is doing and what it verified — everything white-box, visible on screen.",
-    points: ["Model-first AI brain with multi-agent orchestration and RAG", "Confirmation-gated actions — never claims done without proof", "Built with security, auth and end-to-end testing from day one"],
+    what: "My main personal project and the one I care about most: a universal Hinglish voice-first AI companion that talks the way people in India actually talk — not stiff English commands. Saarthi greets you, listens in everyday Hinglish, and narrates two-way what it understood, what it is doing, and what it verified. Everything is white-box and visible on screen, so the user always knows exactly what happened and why.",
+    outcome: "A working AI companion built like a product, not a demo",
+    points: ["Model-first AI brain with multi-agent orchestration and RAG knowledge", "Confirmation-gated actions — it asks before anything important, never claims done without proof", "Consent-gated memory: it remembers only what you allow it to remember", "Security, authentication and end-to-end testing built in from day one", "Honest fallbacks: if it cannot verify something, it says so plainly"],
     stack: ["Python", "LLMs", "RAG", "Multi-Agent", "Voice AI"],
   },
   {
     slug: "shopping-plugin-ai", title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
-    what: "The project Saarthi grew out of: a voice shopping assistant that understands Hinglish, compares products across stores, and explains prices, specs and reviews out loud — like a friend standing next to you in the shop.",
-    points: ["Hinglish voice search and product comparison", "Price, specification and review explanation", "Electron desktop app with a Chrome extension"],
+    what: "The project Saarthi grew out of. Shopping Plugin AI is a voice shopping assistant for people who think in Hinglish: ask out loud, and it searches, compares products across stores, and explains prices, specifications and reviews in simple spoken language — like a knowledgeable friend standing next to you in the shop, not a search box.",
+    outcome: "The foundation that became Saarthi, my universal AI companion",
+    points: ["Hinglish voice search with intent understanding, not keyword matching", "Side-by-side product comparison with grounded price, spec and review data", "Spoken explanations a non-technical user can actually follow", "Electron desktop app plus a Chrome extension, FastAPI backend"],
     stack: ["FastAPI", "PostgreSQL", "Electron", "Chrome Extension"],
   },
   {
     slug: "dam-ai-guardian", title: "DAM AI Guardian", tag: "Live project · Monitoring", kind: "chart", hue: 188, live: "https://dam-ai-guardian-sx3t.vercel.app/login", code: "https://github.com/yash2595/dam-ai-guardian", shot: DAM_SHOT,
-    what: "Full-stack dam safety monitoring app. A real-time dashboard tracks incoming data continuously and raises alerts, deployed on Vercel with a login-protected dashboard.",
-    points: ["Real-time dashboard and alerting", "REST API with MongoDB storage"],
+    what: "A full-stack dam safety monitoring application. Sensor-style data flows into a real-time dashboard that visualises water levels and system health continuously, with alert rules that flag abnormal readings early — giving operators one clear, live view instead of scattered readings.",
+    outcome: "Deployed live on Vercel, open to try from the link",
+    points: ["Real-time dashboard with live charts and alert rules", "REST API with MongoDB storage and a login-protected dashboard", "Clean operator view: levels, flow and sensor status at a glance"],
     stack: ["React", "Node.js", "Express", "MongoDB"],
   },
 ];
@@ -64,11 +69,11 @@ export const JOURNEY_SPAN = 26;
 export const JOURNEY_NOW = 25.9; // ~27 Dec 2026
 export type Job = { org: string; via?: string; role: string; when: string; status: "ongoing" | "done"; start: number; end: number; points: string[]; stack: string[] };
 export const JOURNEY: Job[] = [
-  { org: "HRMS + MyLAT", role: "Full-Stack Developer — live platforms", when: "2026 – Present", status: "ongoing", start: 20, end: JOURNEY_NOW, points: ["Built and led MyLAT, a level assessment platform now used by 1,000+ users", "Built the E2V Workforce HRMS end to end — Laravel, React and an Electron desktop companion, live on its own domain", "Own everything from database design to deployment and real-user support"], stack: ["Laravel", "React", "PHP", "MySQL", "Electron"] },
-  { org: "Internboot", role: "Full Stack Intern", when: "19 Aug 2026 – Present", status: "ongoing", start: 21.6, end: JOURNEY_NOW, points: ["Working on full-stack web development tasks as part of the Internboot internship programme"], stack: ["React", "Node.js", "MongoDB"] },
-  { org: "MantraSetu", role: "Backend / AI Intern", when: "Jul 2026 – 3 Oct 2026", status: "done", start: 20, end: 23.07, points: ["Built REST APIs with Node.js and Express", "Designed MongoDB schemas for a conversational AI navigation product"], stack: ["Node.js", "Express", "MongoDB"] },
-  { org: "AWS Generative AI", via: "AICTE EduSkills", role: "Virtual Intern", when: "Jan – Mar 2026", status: "done", start: 14, end: 17, points: ["10-week programme on generative AI with AWS", "Deployed 3+ cloud-based AI applications using S3 and Lambda"], stack: ["AWS S3", "Lambda", "GenAI"] },
-  { org: "Vault of Codes", role: "Web Development Intern", when: "Nov – Dec 2024", status: "done", start: 0, end: 2, points: ["Built responsive React apps and RESTful APIs", "Integrated MongoDB and MySQL to cut query response time"], stack: ["React", "Node.js", "MySQL"] },
+  { org: "HRMS + MyLAT", role: "Full-Stack Developer — live platforms", when: "2026 – Present", status: "ongoing", start: 20, end: JOURNEY_NOW, points: ["Built and led MyLAT end to end — exam engine, payments flow, QR certificates — now used by 1,000+ users", "Built the E2V Workforce HRMS end to end: Laravel API, React portals for five roles, and an Electron desktop companion, live on hrms.e2vllp.com", "Own the full lifecycle: database design, APIs, UI, deployment, and fixing real-user issues in production", "Work directly with leadership on requirements, and ship in small, verified releases"], stack: ["Laravel", "React", "PHP", "MySQL", "Electron"] },
+  { org: "Internboot", role: "Full Stack Intern", when: "19 Aug 2026 – Present", status: "ongoing", start: 21.6, end: JOURNEY_NOW, points: ["Full-stack web development in the Internboot internship programme — React interfaces backed by Node.js APIs", "Building and shipping features in a team workflow with reviews and deadlines"], stack: ["React", "Node.js", "MongoDB"] },
+  { org: "MantraSetu", role: "Backend / AI Intern", when: "Jul 2026 – 3 Oct 2026", status: "done", start: 20, end: 23.07, points: ["Built REST APIs with Node.js and Express for a conversational AI product", "Designed MongoDB schemas and data models that the AI features sit on", "This is where Saarthi, my Hinglish voice companion, took shape"], stack: ["Node.js", "Express", "MongoDB"] },
+  { org: "AWS Generative AI", via: "AICTE EduSkills", role: "Virtual Intern", when: "Jan – Mar 2026", status: "done", start: 14, end: 17, points: ["10-week AWS generative AI programme through AICTE EduSkills", "Deployed 3+ cloud-based AI applications using S3 and Lambda", "Learned how AI features are hosted, scaled and kept affordable in the cloud"], stack: ["AWS S3", "Lambda", "GenAI"] },
+  { org: "Vault of Codes", role: "Web Development Intern", when: "Nov – Dec 2024", status: "done", start: 0, end: 2, points: ["Built responsive React applications and the RESTful APIs behind them", "Integrated MongoDB and MySQL, and tuned queries to cut response time", "First experience shipping code that other people actually used"], stack: ["React", "Node.js", "MySQL"] },
 ];
 
 export const BADGES: [string, string, string][] = [["Laravel", "8%", "12%"], ["React", "70%", "8%"], ["MySQL", "80%", "46%"], ["LLMs", "66%", "82%"], ["Python", "6%", "70%"], ["Electron", "2%", "40%"]];
@@ -83,10 +88,10 @@ export const STACK: [string, string[]][] = [
 ];
 
 export const SERVICES = [
-  { t: "AI-powered products", b: ["LLM chat, voice and guidance flows", "RAG and multi-agent workflows"], s: ["Python", "LLMs", "RAG"] },
-  { t: "Full-stack applications", b: ["REST APIs with validation", "Schema design and indexing"], s: ["Laravel", "Node.js", "MySQL"] },
-  { t: "SaaS & business portals", b: ["Auth, dashboards, admin panels", "Role-based access, deployed live"], s: ["React", "Laravel", "Electron"] },
-  { t: "Landing pages", b: ["Fast, responsive layouts", "Motion that serves the story"], s: ["Next.js", "GSAP", "Tailwind"] },
+  { t: "AI-powered products", b: ["LLM chat, voice and guidance flows people enjoy using", "RAG knowledge search and multi-agent workflows", "Confirmation-gated actions with honest verification"], s: ["Python", "LLMs", "RAG", "Voice AI"] },
+  { t: "Full-stack applications", b: ["REST APIs with validation, auth and clean contracts", "Database schema design, indexing and performance tuning", "Admin panels and dashboards for daily operations"], s: ["Laravel", "Node.js", "MySQL", "React"] },
+  { t: "SaaS & business portals", b: ["Role-based portals — admin, manager, team, customer", "Onboarding, approvals, reports and audit trails", "Deployed live with real users, not just demos"], s: ["React", "Laravel", "Electron"] },
+  { t: "Landing pages & portfolios", b: ["Fast, responsive pages that load instantly", "Motion and storytelling that serve the message", "SEO-ready, mobile-first, easy to maintain"], s: ["Next.js", "GSAP", "Tailwind"] },
 ];
 
 export const FACTS: [string, string][] = [["Based in", "Ghaziabad, India (IST)"], ["Right now", "Building live platforms — MyLAT & HRMS"], ["Focus", "AI + Full-Stack"], ["Education", "B.Tech CSE, IMS · 2023–2027"]];
@@ -100,23 +105,23 @@ export const ACHIEVE = [
 export const EDU = { degree: "B.Tech, Computer Science & Engineering", school: "IMS Engineering College, Ghaziabad · 2023–2027", cgpa: "8.0", subjects: ["DSA", "OOP", "DBMS", "SQL", "Java"] };
 
 export const WHY = [
-  ["Frontend to database, one person", "I build the React interface, the Laravel or Node API, and the MySQL or MongoDB layer behind it — and ship the whole thing."],
-  ["Live products, real users", "MyLAT has assessed 1,000+ users and the HRMS runs a real company's daily workflow. Not demos — production."],
-  ["AI that actually ships", "LLM, RAG and voice features wired into real products, like the Saarthi Hinglish companion."],
-  ["Tested before it ships", "End-to-end testing, exact-number verification, and honest status — done, partial, or not verified."],
+  ["Frontend to database, one person", "I design the database, build the Laravel or Node API, craft the React interface, wire in the AI, and deploy the whole thing — so nothing falls between teams and every layer fits."],
+  ["Live products, real users", "MyLAT has assessed 1,000+ users and the HRMS runs a real company's daily workflow on its own domain. These are production systems with real users, real data and real deadlines — not demos."],
+  ["AI that actually ships", "LLM, RAG, multi-agent and voice features wired into real products — like Saarthi, my Hinglish voice companion that shows its work and never fakes a confirmation."],
+  ["Tested before it ships", "End-to-end testing on the real user path, exact-number verification, and honest status reporting — done, partial, or not verified. You always know where things stand."],
 ];
 
 export const STEPS = [
-  { t: "Understand", d: "Start with the goal, the users and the constraints, so the right thing gets built.", tags: ["Requirements", "User flows"] },
-  { t: "Design", d: "Plan the data model and API contracts first, then the screens that sit on top.", tags: ["Schema design", "REST APIs"] },
-  { t: "Build", d: "React frontends, Laravel or Node backends, Electron companions, and AI features through LLMs.", tags: ["React", "Laravel", "LLMs"] },
-  { t: "Ship & improve", d: "Deploy, test end to end with real users, then iterate on real feedback.", tags: ["Deployment", "Testing", "Support"] },
+  { t: "Understand", d: "I start with the goal, the users and the constraints — who will use this, what success looks like, and what must never break — so the right thing gets built first time.", tags: ["Requirements", "User flows"] },
+  { t: "Design", d: "Data model and API contracts first, screens second. A clean foundation means features stay easy to add months later instead of turning into rewrites.", tags: ["Schema design", "REST APIs"] },
+  { t: "Build", d: "React frontends, Laravel or Node backends, Electron desktop companions, and AI features through LLMs and RAG — built in small pieces, each one working before the next begins.", tags: ["React", "Laravel", "LLMs"] },
+  { t: "Ship & improve", d: "Deploy to a real domain, test the full user journey end to end, watch real users, and iterate on their feedback. Shipping is the start, not the finish.", tags: ["Deployment", "Testing", "Support"] },
 ];
 
 export const FAQ = [
-  ["What do you build?", "AI + full-stack products: web platforms, business portals, desktop companions and LLM-powered features — taken from idea to live, with real users."],
+  ["What do you build?", "AI + full-stack products taken from idea to live: web platforms, business portals with role-based access, desktop companions, and LLM-powered features like voice assistants and RAG search. MyLAT and the E2V Workforce HRMS are both in production with real users today."],
   ["What is your tech stack?", "React and Next.js on the frontend; Laravel, Core PHP, Node.js and Express with MySQL, MongoDB or PostgreSQL on the backend; Python, LLMs and RAG for AI; Electron for desktop."],
-  ["Have you shipped anything live?", "Yes. MyLAT (1,000+ users) and the E2V Workforce HRMS are both live in production, and DAM AI Guardian is deployed and open to try. Links are in the Work section."],
+  ["Have you shipped anything live?", "Yes — that is the core of my work. MyLAT (1,000+ users, QR-verifiable certificates) and the E2V Workforce HRMS (five role portals, desktop tracking companion) are live in production, Saarthi is deployed, and DAM AI Guardian is open to try. Every project on the Work page links to the real product."],
   ["What is the best way to reach you?", "Email or WhatsApp is fastest. The contact section has the form, a Gmail compose button and my phone number."],
-  ["Where are you based?", "Ghaziabad, India, on IST (UTC+5:30). Happy to work remote or relocate for the right opportunity."],
+  ["Where are you based?", "Ghaziabad, India (IST, UTC+5:30), studying B.Tech Computer Engineering at IMS Engineering College (2023–2027). I work well remotely and I am happy to relocate for the right opportunity."],
 ];

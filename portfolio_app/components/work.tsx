@@ -142,6 +142,7 @@ export function Panel({ p, i, n }: { p: Project; i: number; n: number }) {
           <div className="flex items-center gap-3 font-mono text-xs text-white/60"><span className="text-3xl font-extrabold text-white/20">{String(i + 1).padStart(2, "0")}<span className="text-base">/{String(n).padStart(2, "0")}</span></span><span className="rounded-full border border-white/20 px-3 py-1">{p.tag}</span></div>
           <h3 className="text-3xl font-extrabold md:text-4xl">{p.title}</h3>
           <div><p className="mb-1 font-mono text-[11px] font-bold uppercase tracking-widest text-sky-300">What it is</p><p className="leading-relaxed text-white/75">{p.what}</p></div>
+          <p className="flex items-start gap-2 text-sm font-bold text-green-300"><i className="live-dot mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-green-400" />{p.outcome}</p>
           <div><p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-widest text-sky-300">Key features</p>
             <ul className="space-y-2 text-sm text-white/80">{p.points.map((x) => <li key={x} className="flex gap-2"><span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full bg-sky-400/20 text-[10px] text-sky-300">✓</span>{x}</li>)}</ul></div>
           <div><p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-widest text-sky-300">Built with</p>

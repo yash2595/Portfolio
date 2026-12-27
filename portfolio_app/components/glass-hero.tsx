@@ -100,13 +100,13 @@ export default function GlassHero() {
           </div>
           <div aria-hidden className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-white/85 via-white/35 via-45% to-transparent to-65% md:block" />
           <div className="relative z-10 mx-auto -mt-10 flex w-full max-w-[100vw] flex-col rounded-t-[2rem] bg-white px-5 pb-12 pt-8 shadow-[0_-18px_50px_rgba(12,17,29,.12)] md:mt-0 md:min-h-[100svh] md:justify-center md:rounded-none md:bg-transparent md:px-14 md:pb-0 md:pt-0 md:shadow-none">
-            <p className="hero-fade mb-5 flex max-w-[92vw] flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] font-bold uppercase leading-relaxed tracking-widest text-brand md:text-xs"><i className="live-dot h-2 w-2 shrink-0 rounded-full bg-green-500" />{P.roleA} &amp; {P.roleB} · Live products, real users</p>
+            <p className="hero-fade mb-5 flex max-w-[92vw] items-start gap-2 font-mono text-[11px] font-bold uppercase leading-relaxed tracking-widest text-brand md:items-center md:text-xs"><i className="live-dot mt-1 h-2 w-2 shrink-0 rounded-full bg-green-500 md:mt-0" /><span>{P.roleA} &amp; {P.roleB} · Live products, real users</span></p>
             <h1 className="max-w-full text-[clamp(2.55rem,11.5vw,6.8rem)] font-extrabold leading-[0.98] tracking-tight ">
               {["Building", "Beyond"].map((w) => <span key={w} className="block overflow-hidden pb-2"><span className="hl block">{w}</span></span>)}
               <span className="block overflow-hidden pb-2"><span className="hl text-shine block">Possible.</span></span>
             </h1>
             <p className="hero-fade mt-6 flex min-h-8 w-fit max-w-full items-center rounded-full bg-brand/10 px-3 py-1.5 font-mono text-base font-bold text-ink md:bg-transparent md:px-0 md:py-0 md:text-xl"><span className="text-brand">&gt;&nbsp;</span><Scramble words={ROLES} /></p>
-            <p className="hero-fade mt-4 max-w-[36ch] text-base font-medium leading-relaxed text-ink/85 md:max-w-sm md:font-normal md:text-ink/70">I'm Yash. I build and lead live platforms — MyLAT with 1,000+ users and an enterprise HRMS — and AI products like Saarthi, a Hinglish voice companion. Move your cursor (or drag) over the portrait.</p>
+            <p className="hero-fade mt-4 max-w-[36ch] text-base font-medium leading-relaxed text-ink/85 md:max-w-sm md:font-normal md:text-ink/70">I'm Yash Mishra. I design, build and lead complete products — MyLAT, an assessment platform used by 1,000+ people, an enterprise HRMS running a real company, and Saarthi, a Hinglish voice AI companion. Database to interface to AI to deployment: I ship the whole thing, live.</p>
             <div className="hero-fade mt-8 flex flex-wrap gap-3">
               <Magnetic><Link href="/work" className="block rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition hover:bg-brand">See my work</Link></Magnetic>
               <Magnetic><Link href="/contact" className="block rounded-full border border-ink/20 bg-white/70 px-6 py-3 text-sm font-bold backdrop-blur">Get in touch</Link></Magnetic>
@@ -129,7 +129,7 @@ export default function GlassHero() {
           <div className="space-y-6">
             <div className="rv"><Pill>About me</Pill></div>
             <h2 className="rv text-4xl font-extrabold leading-tight md:text-5xl">Clean code on both sides of the <span className="text-shine">API</span>.</h2>
-            <p className="rv leading-relaxed text-ink/70">I'm a B.Tech Computer Engineering student at IMS Engineering College, Ghaziabad (2023–2027), working as an AI + full-stack developer. I design the database, build the API and the interface, wire in the AI — and ship production platforms that real people use every day.</p>
+            <p className="rv leading-relaxed text-ink/70">I'm a B.Tech Computer Engineering student at IMS Engineering College, Ghaziabad (2023–2027), working as an AI + full-stack developer. While studying, I built and led two production platforms — MyLAT for 1,000+ users and an HRMS a real company runs on — and I'm building Saarthi, a Hinglish voice AI companion. I design the database, build the API and the interface, wire in the AI, deploy it, and support the real users on it.</p>
             <div className="rv grid grid-cols-2 gap-3">
               {FACTS.map(([k, v]) => (
                 <div key={k} className="rounded-2xl border border-ink/10 bg-white p-4 transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
