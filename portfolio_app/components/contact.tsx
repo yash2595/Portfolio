@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { P, NAV } from "@/lib/data";
 import { Magnetic, Marquee, Particles, Words } from "@/components/fx";
+import Link from "next/link";
 
 const I = {
   mail: "M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z",
@@ -131,7 +132,7 @@ export function Contact() {
         <div className="stroke-text pointer-events-none select-none text-center text-[clamp(3rem,13vw,11rem)] font-extrabold uppercase leading-none tracking-tight">Yash Mishra</div>
         <div className="mx-auto mt-8 flex max-w-6xl flex-col items-center justify-between gap-4 text-sm text-white/50 md:flex-row">
           <p>© {new Date().getFullYear()} {P.name} · {P.roleA} &amp; {P.roleB}</p>
-          <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1">{NAV.map(([l, h]) => <li key={h}><a href={h} className="transition hover:text-white">{l}</a></li>)}</ul>
+          <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1">{NAV.map(([l, h]) => <li key={h}><Link href={h} className="transition hover:text-white">{l}</Link></li>)}</ul>
           <Magnetic><button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="rounded-full border border-white/20 px-4 py-2 font-bold text-white transition hover:bg-white hover:text-ink">Back to top ↑</button></Magnetic>
         </div>
         <p className="mt-4 text-center font-mono text-[11px] text-white/30">Designed &amp; built by me with Next.js, GSAP and Tailwind CSS</p>

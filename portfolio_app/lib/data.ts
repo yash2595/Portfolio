@@ -1,4 +1,4 @@
-import { HRMS_SHOT, SHOPPING_SHOT } from "./shots";
+import { HRMS_SHOT, SHOPPING_SHOT, MYLAT_SHOT, SAARTHI_SHOT, DAM_SHOT } from "./shots";
 
 export const P = {
   name: "Yash Mishra",
@@ -6,53 +6,53 @@ export const P = {
   roleB: "Full-Stack Developer",
   email: "yashmishra2147@gmail.com",
   phone: "+91 73003 89702",
-  resume: "resume.html",
+  resume: "/Portfolio/resume.html",
   github: "https://github.com/yash2595",
   linkedin: "https://www.linkedin.com/in/yash-mishra-dev",
 };
 
 export const HERO = {
-  base: "images/yash.webp",
-  reveal: "images/yash.webp",
+  base: "/Portfolio/images/yash.webp",
+  reveal: "/Portfolio/images/yash.webp",
   baseFilter: "grayscale(1) contrast(1.15) brightness(.98)",
   revealFilter: "saturate(1.15) contrast(1.04)",
 };
 
-export const NAV: [string, string][] = [["About", "#sec-identity"], ["Work", "#sec-showcase"], ["Journey", "#sec-journey"], ["Stack", "#sec-skills"], ["Contact", "#sec-contact"]];
+export const NAV: [string, string][] = [["Home", "/"], ["Work", "/work"], ["About", "/about"], ["Journey", "/journey"], ["Stack", "/stack"], ["Contact", "/contact"]];
 
 export const METRICS: [number, string, string][] = [[1000, "Users on MyLAT", "1,000+"], [2, "Live platforms led", "2"], [900, "Teams beaten as SNU Hackathon finalist", "900+"], [200, "Attendees at GDG events I led", "200+"]];
 
 export const ROLES = ["AI + Full-Stack Developer", "Laravel · React · Electron", "PHP · MySQL · Node.js", "LLM · RAG · Voice AI Builder"];
 
-export type Project = { title: string; tag: string; kind: "exam" | "chat" | "chart" | "grid"; hue: number; what: string; points: string[]; stack: string[]; live?: string; code?: string; shot?: string };
+export type Project = { slug: string; title: string; tag: string; kind: "exam" | "chat" | "chart" | "grid"; hue: number; what: string; points: string[]; stack: string[]; live?: string; code?: string; shot?: string };
 
 export const PROJECTS: Project[] = [
   {
-    title: "MyLAT", tag: "Live product · Ed-tech · 1,000+ users", kind: "exam", hue: 222, live: "https://mylatindia.com/", shot: "images/projects/mylat.webp",
+    slug: "mylat", title: "MyLAT", tag: "Live product · Ed-tech · 1,000+ users", kind: "exam", hue: 222, live: "https://mylatindia.com/", shot: MYLAT_SHOT,
     what: "Level Assessment Test platform I built and led. A student pays the fee, books a batch slot, takes one 60-minute, 100-question test, and instantly gets a verified Level 1–5 with a QR-verifiable certificate — then placement matching by level.",
     points: ["1,000+ users handled on the live platform", "100-question timed exam, server-side timer and autosave", "Instant level result with QR-verifiable certificate"],
     stack: ["PHP 8.2", "MySQL", "Modular Architecture", "QR Certificates"],
   },
   {
-    title: "HRMS · E2V Workforce", tag: "Live product · Enterprise HRMS", kind: "grid", hue: 160, live: "https://hrms.e2vllp.com/", shot: HRMS_SHOT,
+    slug: "hrms", title: "HRMS · E2V Workforce", tag: "Live product · Enterprise HRMS", kind: "grid", hue: 160, live: "https://hrms.e2vllp.com/", shot: HRMS_SHOT,
     what: "Employee workflow tracking platform running live for a real company. Five role portals — Admin, Manager, Team Leader, HR and Employee — with a desktop companion that tracks work only between clock-in and clock-out. No screenshots, ever.",
     points: ["Geofenced login and clock-in inside office hours, WFH approvals", "Retroactive idle tracking, overtime approvals, monthly TCR reports", "Onboarding with document upload, policy acknowledgement, Drive sync"],
     stack: ["Laravel", "React", "Electron", "MySQL"],
   },
   {
-    title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, live: "https://saarthi-mantrasetu.vercel.app/", shot: "images/projects/saarthi.webp",
+    slug: "saarthi", title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, live: "https://saarthi-mantrasetu.vercel.app/", shot: SAARTHI_SHOT,
     what: "My main personal project: a Hinglish voice-first AI companion that talks the way people actually talk. It greets you, narrates what it understood, what it is doing and what it verified — everything white-box, visible on screen.",
     points: ["Model-first AI brain with multi-agent orchestration and RAG", "Confirmation-gated actions — never claims done without proof", "Built with security, auth and end-to-end testing from day one"],
     stack: ["Python", "LLMs", "RAG", "Multi-Agent", "Voice AI"],
   },
   {
-    title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
+    slug: "shopping-plugin-ai", title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
     what: "The project Saarthi grew out of: a voice shopping assistant that understands Hinglish, compares products across stores, and explains prices, specs and reviews out loud — like a friend standing next to you in the shop.",
     points: ["Hinglish voice search and product comparison", "Price, specification and review explanation", "Electron desktop app with a Chrome extension"],
     stack: ["FastAPI", "PostgreSQL", "Electron", "Chrome Extension"],
   },
   {
-    title: "DAM AI Guardian", tag: "Live project · Monitoring", kind: "chart", hue: 188, live: "https://dam-ai-guardian-sx3t.vercel.app/login", code: "https://github.com/yash2595/dam-ai-guardian", shot: "images/projects/dam.webp",
+    slug: "dam-ai-guardian", title: "DAM AI Guardian", tag: "Live project · Monitoring", kind: "chart", hue: 188, live: "https://dam-ai-guardian-sx3t.vercel.app/login", code: "https://github.com/yash2595/dam-ai-guardian", shot: DAM_SHOT,
     what: "Full-stack dam safety monitoring app. A real-time dashboard tracks incoming data continuously and raises alerts, deployed on Vercel with a login-protected dashboard.",
     points: ["Real-time dashboard and alerting", "REST API with MongoDB storage"],
     stack: ["React", "Node.js", "Express", "MongoDB"],

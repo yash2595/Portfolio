@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { PROJECTS, JOURNEY, JOURNEY_SPAN, JOURNEY_NOW, type Project } from "@/lib/data";
+import Link from "next/link";
 
 const Browser = ({ url, children }: { url: string; children: React.ReactNode }) => (
   <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#0a0f1d] shadow-[0_30px_80px_rgba(0,0,0,.5)]">
@@ -123,7 +124,7 @@ function Shot({ src, url, alt, onFail }: { src: string; url: string; alt: string
   );
 }
 
-function Visual({ p }: { p: Project }) {
+export function Visual({ p }: { p: Project }) {
   const [local, setLocal] = useState(true);
   const host = p.live ? p.live.replace(/^https?:\/\//, "").replace(/\/$/, "") : p.code ? p.code.replace(/^https?:\/\//, "") : "";
   // Real project screenshots only — no third-party thumbnail service (it served bot-check pages).
@@ -133,7 +134,7 @@ function Visual({ p }: { p: Project }) {
 }
 
 
-function Panel({ p, i, n }: { p: Project; i: number; n: number }) {
+export function Panel({ p, i, n }: { p: Project; i: number; n: number }) {
   return (
     <div className="panel lg:sticky" style={{ top: `${96 + i * 18}px` }}>
       <div className="panel-in grid gap-8 rounded-[2rem] border border-white/10 p-6 shadow-2xl md:p-10 lg:grid-cols-[1fr_1.05fr] lg:items-center" style={{ background: `linear-gradient(135deg,hsl(${p.hue} 60% 9%),hsl(${p.hue} 55% 15%))` }}>
@@ -148,6 +149,7 @@ function Panel({ p, i, n }: { p: Project; i: number; n: number }) {
           <div className="flex flex-wrap gap-3 pt-1">
             {p.live && <a href={p.live} target="_blank" rel="noopener noreferrer" className="rounded-full bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-brand hover:text-white">Visit live site ↗</a>}
             {p.code && <a href={p.code} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-white/10">View on GitHub ↗</a>}
+            <Link href={`/work/${p.slug}`} className="rounded-full border border-sky-400/50 px-6 py-3 text-sm font-bold text-sky-300 transition hover:bg-sky-400 hover:text-ink">Case study →</Link>
           </div>
         </div>
         <div><Visual p={p} /></div>
