@@ -56,7 +56,7 @@ export const PROJECTS: Project[] = [
     stack: ["FastAPI", "PostgreSQL", "Electron", "Chrome Extension"],
   },
   {
-    slug: "dam-ai-guardian", title: "DAM AI Guardian", tag: "Live project · Monitoring", kind: "chart", hue: 188, live: "https://dam-ai-guardian-sx3t.vercel.app/login", code: "https://github.com/yash2595/dam-ai-guardian", shot: DAM_SHOT,
+    slug: "dam-ai-guardian", title: "DAM AI Guardian", tag: "Live project · Monitoring", kind: "chart", hue: 188, live: "https://dam-ai-guardian-sx3t.vercel.app/", code: "https://github.com/yash2595/dam-ai-guardian", shot: DAM_SHOT,
     what: "A full-stack dam safety monitoring application. Sensor-style data flows into a real-time dashboard that visualises water levels and system health continuously, with alert rules that flag abnormal readings early — giving operators one clear, live view instead of scattered readings.",
     outcome: "Deployed live on Vercel, open to try from the link",
     points: ["Real-time dashboard with live charts and alert rules", "REST API with MongoDB storage and a login-protected dashboard", "Clean operator view: levels, flow and sensor status at a glance"],
