@@ -4,7 +4,7 @@ import { PageHero, Pill, Stats, CtaBand } from "@/components/site";
 import { Beyond, Faq } from "@/components/more";
 import { HERO, FACTS } from "@/lib/data";
 
-export const metadata: Metadata = { title: "About — Yash Mishra", description: "AI + full-stack developer from Ghaziabad. B.Tech CSE at IMS Engineering College (2023–2027). Builder of MyLAT, HRMS and Saarthi." };
+export const metadata: Metadata = { title: "About — Yash Mishra", description: "AI + full-stack developer from Ghaziabad. B.Tech CSE at IMS Engineering College (2023–2027). Builder of MyLAT and HRMS; now building Vaani AI." };
 
 export default function AboutPage() {
   return (

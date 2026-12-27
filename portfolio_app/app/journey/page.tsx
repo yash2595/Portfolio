@@ -3,7 +3,7 @@ import { PageHero, Pill, CtaBand } from "@/components/site";
 import { Journey } from "@/components/work";
 import { ProcessTrack } from "@/components/more";
 
-export const metadata: Metadata = { title: "Journey — Yash Mishra", description: "From internships to leading live platforms: Yash Mishra's journey building MyLAT, HRMS and Saarthi." };
+export const metadata: Metadata = { title: "Journey — Yash Mishra", description: "From internships to leading live platforms: Yash Mishra's journey building MyLAT, HRMS and Vaani AI." };
 
 export default function JourneyPage() {
   return (
