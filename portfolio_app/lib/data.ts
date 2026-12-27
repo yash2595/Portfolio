@@ -42,15 +42,15 @@ export const PROJECTS: Project[] = [
     stack: ["Laravel", "React", "Electron", "MySQL"],
   },
   {
-    slug: "saarthi", title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, live: "https://saarthi-mantrasetu.vercel.app/", shot: SAARTHI_SHOT,
-    what: "My main personal project and the one I care about most: a universal Hinglish voice-first AI companion that talks the way people in India actually talk — not stiff English commands. Saarthi greets you, listens in everyday Hinglish, and narrates two-way what it understood, what it is doing, and what it verified. Everything is white-box and visible on screen, so the user always knows exactly what happened and why.",
-    outcome: "A working AI companion built like a product, not a demo",
-    points: ["Model-first AI brain with multi-agent orchestration and RAG knowledge", "Confirmation-gated actions — it asks before anything important, never claims done without proof", "Consent-gated memory: it remembers only what you allow it to remember", "Security, authentication and end-to-end testing built in from day one", "Honest fallbacks: if it cannot verify something, it says so plainly"],
+    slug: "saarthi", title: "Saarthi", tag: "Currently building · Universal Hinglish voice AI", kind: "chat", hue: 24, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SAARTHI_SHOT,
+    what: "My main project, currently in active development: Saarthi is a universal Hinglish voice-first AI companion for everyday work — not just shopping. It began as Shopping Plugin AI, and outgrew that name. Saarthi will greet you, listen the way people in India actually talk, and help across shopping, forms, reminders and calendar, bill and recharge guidance, yatra planning and email drafting as it grows — narrating two-way what it understood, what it is doing, and what it verified, white-box on screen.",
+    outcome: "Currently building — one companion for all kinds of everyday work",
+    points: ["Everyday Hinglish both ways — boliye, Saarthi karega", "Shopping, forms, reminders, bills, yatra and email help in one companion", "White-box narration: samjha, kar raha hoon, verify kar liya", "Confirmation before anything important — never claims done without proof", "Consent-gated memory, security and end-to-end testing from day one"],
     stack: ["Python", "LLMs", "RAG", "Multi-Agent", "Voice AI"],
   },
   {
-    slug: "shopping-plugin-ai", title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
-    what: "The project Saarthi grew out of. Shopping Plugin AI is a voice shopping assistant for people who think in Hinglish: ask out loud, and it searches, compares products across stores, and explains prices, specifications and reviews in simple spoken language — like a knowledgeable friend standing next to you in the shop, not a search box.",
+    slug: "shopping-plugin-ai", title: "Saarthi (formerly Shopping Plugin AI)", tag: "Where Saarthi began · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
+    what: "Where Saarthi began. It started as a voice shopping assistant for people who think in Hinglish: ask out loud, and it searches, compares products across stores, and explains prices, specifications and reviews in simple spoken language — like a knowledgeable friend standing next to you in the shop, not a search box.",
     outcome: "The foundation that became Saarthi, my universal AI companion",
     points: ["Hinglish voice search with intent understanding, not keyword matching", "Side-by-side product comparison with grounded price, spec and review data", "Spoken explanations a non-technical user can actually follow", "Electron desktop app plus a Chrome extension, FastAPI backend"],
     stack: ["FastAPI", "PostgreSQL", "Electron", "Chrome Extension"],
@@ -121,7 +121,7 @@ export const STEPS = [
 export const FAQ = [
   ["What do you build?", "AI + full-stack products taken from idea to live: web platforms, business portals with role-based access, desktop companions, and LLM-powered features like voice assistants and RAG search. MyLAT and the E2V Workforce HRMS are both in production with real users today."],
   ["What is your tech stack?", "React and Next.js on the frontend; Laravel, Core PHP, Node.js and Express with MySQL, MongoDB or PostgreSQL on the backend; Python, LLMs and RAG for AI; Electron for desktop."],
-  ["Have you shipped anything live?", "Yes — that is the core of my work. MyLAT (1,000+ users, QR-verifiable certificates) and the E2V Workforce HRMS (five role portals, desktop tracking companion) are live in production, Saarthi is deployed, and DAM AI Guardian is open to try. Every project on the Work page links to the real product."],
+  ["Have you shipped anything live?", "Yes — that is the core of my work. MyLAT (1,000+ users, QR-verifiable certificates) and the E2V Workforce HRMS (five role portals, desktop tracking companion) are live in production, Saarthi is in active development, and DAM AI Guardian is open to try. Every project on the Work page links to the real product."],
   ["What is the best way to reach you?", "Email or WhatsApp is fastest. The contact section has the form, a Gmail compose button and my phone number."],
   ["Where are you based?", "Ghaziabad, India (IST, UTC+5:30), studying B.Tech Computer Engineering at IMS Engineering College (2023–2027). I work well remotely and I am happy to relocate for the right opportunity."],
 ];
