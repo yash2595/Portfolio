@@ -1,3 +1,5 @@
+import { HRMS_SHOT, SHOPPING_SHOT } from "./shots";
+
 export const P = {
   name: "Yash Mishra",
   roleA: "AI Engineer",
@@ -32,19 +34,19 @@ export const PROJECTS: Project[] = [
     stack: ["PHP 8.2", "MySQL", "Modular Architecture", "QR Certificates"],
   },
   {
-    title: "HRMS · E2V Workforce", tag: "Live product · Enterprise HRMS", kind: "grid", hue: 160, live: "https://hrms.e2vllp.com/",
+    title: "HRMS · E2V Workforce", tag: "Live product · Enterprise HRMS", kind: "grid", hue: 160, live: "https://hrms.e2vllp.com/", shot: HRMS_SHOT,
     what: "Employee workflow tracking platform running live for a real company. Five role portals — Admin, Manager, Team Leader, HR and Employee — with a desktop companion that tracks work only between clock-in and clock-out. No screenshots, ever.",
     points: ["Geofenced login and clock-in inside office hours, WFH approvals", "Retroactive idle tracking, overtime approvals, monthly TCR reports", "Onboarding with document upload, policy acknowledgement, Drive sync"],
     stack: ["Laravel", "React", "Electron", "MySQL"],
   },
   {
-    title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, shot: "images/projects/saarthi.webp",
+    title: "Saarthi · MantraSetu", tag: "AI product · Hinglish voice companion", kind: "chat", hue: 24, live: "https://saarthi-mantrasetu.vercel.app/", shot: "images/projects/saarthi.webp",
     what: "My main personal project: a Hinglish voice-first AI companion that talks the way people actually talk. It greets you, narrates what it understood, what it is doing and what it verified — everything white-box, visible on screen.",
     points: ["Model-first AI brain with multi-agent orchestration and RAG", "Confirmation-gated actions — never claims done without proof", "Built with security, auth and end-to-end testing from day one"],
     stack: ["Python", "LLMs", "RAG", "Multi-Agent", "Voice AI"],
   },
   {
-    title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai",
+    title: "Shopping Plugin AI", tag: "AI product · Voice shopping", kind: "chat", hue: 280, code: "https://github.com/yash2595/Shopping-plugin-ai", shot: SHOPPING_SHOT,
     what: "The project Saarthi grew out of: a voice shopping assistant that understands Hinglish, compares products across stores, and explains prices, specs and reviews out loud — like a friend standing next to you in the shop.",
     points: ["Hinglish voice search and product comparison", "Price, specification and review explanation", "Electron desktop app with a Chrome extension"],
     stack: ["FastAPI", "PostgreSQL", "Electron", "Chrome Extension"],

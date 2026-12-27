@@ -124,11 +124,10 @@ function Shot({ src, url, alt, onFail }: { src: string; url: string; alt: string
 }
 
 function Visual({ p }: { p: Project }) {
-  const [live, setLive] = useState(true);
   const [local, setLocal] = useState(true);
-  const host = p.live ? p.live.replace(/^https?:\/\//, "").replace(/\/$/, "") : "";
-  if (p.shot && local) return <><Shot src={p.shot} url={host || p.title} alt={`${p.title} screenshot`} onFail={() => setLocal(false)} /><p className="mt-2 text-center font-mono text-[10px] text-white/35">Hover to scroll through the page</p></>;
-  if (p.live && live) return <><Shot src={`https://image.thum.io/get/width/1280/noanimate/${p.live}`} url={host} alt={`${p.title} live preview`} onFail={() => setLive(false)} /><p className="mt-2 text-center font-mono text-[10px] text-white/35">Live preview of {host}</p></>;
+  const host = p.live ? p.live.replace(/^https?:\/\//, "").replace(/\/$/, "") : p.code ? p.code.replace(/^https?:\/\//, "") : "";
+  // Real project screenshots only — no third-party thumbnail service (it served bot-check pages).
+  if (p.shot && local) return <><Shot src={p.shot} url={host || p.title} alt={`${p.title} — real screenshot`} onFail={() => setLocal(false)} /><p className="mt-2 text-center font-mono text-[10px] text-white/35">Real screenshot{host ? ` · ${host}` : ""}</p></>;
   const V = VIS[p.kind];
   return <><V /><p className="mt-2 text-center font-mono text-[10px] text-white/35">Animated illustration of the product UI</p></>;
 }
