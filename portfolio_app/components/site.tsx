@@ -155,25 +155,25 @@ export function FeaturedWork() {
 }
 
 export function SaarthiHighlight() {
-  const p = PROJECTS[2];
+  const p = PROJECTS[3];
   return (
     <section className="mx-auto max-w-6xl px-6 py-20">
       <div className="rv grid overflow-hidden rounded-[2rem] bg-deep text-white shadow-2xl lg:grid-cols-2">
         <div className="relative min-h-64">
-          {p.shot && <img src={p.shot} alt="Saarthi — universal Hinglish voice AI companion" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-top" />}
+          {p.shot && <img src={p.shot} alt="Vaani AI — Hinglish voice-first AI companion" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-top" />}
           <span className="absolute left-5 top-5 flex items-center gap-2 rounded-full bg-black/55 px-3 py-1.5 font-mono text-[10px] font-bold uppercase tracking-widest backdrop-blur"><i className="live-dot h-2 w-2 rounded-full bg-green-400" />Currently building</span>
         </div>
         <div className="relative p-8 md:p-12">
           <div className="blob -right-16 -top-16 h-64 w-64 bg-orange-500" style={{ opacity: 0.3 }} />
           <div className="relative">
-            <Pill dark>My main project</Pill>
-            <h2 className="mt-5 text-3xl font-extrabold leading-tight md:text-4xl">Saarthi — boliye, <span className="text-shine">Saarthi karega.</span></h2>
+            <Pill dark>My main project · Startup in the making</Pill>
+            <h2 className="mt-5 text-3xl font-extrabold leading-tight md:text-4xl">Vaani AI — boliye, <span className="text-shine">Vaani karegi.</span></h2>
             <p className="mt-4 leading-relaxed text-white/70">{p.what}</p>
             <ul className="mt-6 space-y-3 text-sm text-white/85">
               {p.points.map((x) => <li key={x} className="flex gap-3"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-orange-500/25 text-[11px] text-orange-300">✓</span>{x}</li>)}
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/work/saarthi" className="rounded-full bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-brand hover:text-white">Saarthi case study →</Link>
+              <Link href="/work/shopping-plugin-ai" className="rounded-full bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-brand hover:text-white">Vaani AI case study →</Link>
               {p.code && <a href={p.code} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-white/10">View on GitHub ↗</a>}
             </div>
           </div>

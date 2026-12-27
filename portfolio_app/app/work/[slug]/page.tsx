@@ -73,7 +73,7 @@ const DETAIL: Record<string, { role: string; problem: string; story: string[]; h
     role: "My main personal project — concept, AI brain, product, testing",
     problem: "Most AI assistants speak stiff English and act silently — users cannot tell what was understood, what is happening, or whether anything actually got done. For everyday India, that breaks trust before it builds it.",
     story: [
-      "Saarthi is a universal Hinglish voice-first AI companion for all kinds of everyday work. It began as Shopping Plugin AI — a shopping-only assistant — and outgrew that name. As it grows it will help with shopping, forms, reminders and calendar, bill and recharge guidance, yatra planning and email drafting, speaking the way people actually talk and narrating two-way what it understood, what it is doing, and what it verified. Everything is white-box and visible on screen — no silent actions, no fake confirmations, no claiming a message was sent or a booking was made without proof.",
+      "Saarthi is the Hinglish voice companion I built for MantraSetu: it greets users, speaks the way people actually talk, and guides them through the platform by voice — narrating two-way what it understood, what it is doing, and what it verified. Everything is white-box and visible on screen — no silent actions, no fake confirmations, no claiming anything is done without proof.",
       "Under the hood it is a model-first AI brain with multi-agent orchestration, RAG knowledge, confirmation-gated actions, consent-gated memory and honest fallbacks. I built it with security, authentication and end-to-end testing from day one, and I test understanding the hard way — with messy, real, everyday speech, not clean demo sentences.",
     ],
     how: [
@@ -86,7 +86,7 @@ const DETAIL: Record<string, { role: string; problem: string; story: string[]; h
       ["Knowledge", "RAG over a vector store so answers are grounded in real information, not invented."],
       ["Actions", "Confirmation-gated execution — email, calendar, forms, bookings and everyday tasks only after the user approves, with proof shown on screen."],
       ["Memory & safety", "Consent-gated memory, authentication, and honest fallbacks that say plainly when something cannot be verified."],
-      ["Status", "Currently in active development — built and tested locally end to end, with live providers connected step by step and verified before any claim is made."],
+      ["Deployment", "Deployed live at saarthi-mantrasetu.vercel.app as the MantraSetu experience."],
     ],
     decisions: [
       "Model-first brain: the AI understands intent and drives the action; rules are only a labelled fallback",
@@ -94,14 +94,14 @@ const DETAIL: Record<string, { role: string; problem: string; story: string[]; h
       "Consent-gated memory — Saarthi remembers only what the user allows",
       "Emergency and clarification gates first: when unsure, it asks instead of guessing",
     ],
-    impact: "Currently building — my main project, and the one I am building towards a startup: one trusted companion for everyday work, in everyday language.",
+    impact: "A live voice companion experience on MantraSetu, guiding real users in everyday Hinglish.",
   },
   "shopping-plugin-ai": {
-    role: "Built end to end — voice layer, backend, desktop app, extension",
-    problem: "Online shopping assumes fluent English and patience with filters and spec sheets. For a Hinglish speaker, comparing products across stores is slow and confusing — exactly where a voice companion helps most.",
+    role: "My main project — concept, AI brain, product, testing; a startup in the making",
+    problem: "Most AI assistants speak stiff English and act silently, and everyday tasks — shopping, forms, bills, travel, reminders — assume fluent English and patience with apps. For everyday India, that breaks trust before it builds it.",
     story: [
-      "Saarthi began as Shopping Plugin AI, a Hinglish voice shopping assistant: ask out loud, and it searches, compares products across stores, and explains prices, specifications and reviews in simple spoken language — like a knowledgeable friend standing next to you in the shop.",
-      "It combines a FastAPI/PostgreSQL backend with an Electron desktop app and a Chrome extension, with grounded product data throughout — it only says what it can verify. Building it taught me the core lesson behind Saarthi: people trust an assistant that shows its work.",
+      "Vaani AI is a universal Hinglish voice-first AI companion for everyday work. It evolved from Shopping Plugin AI — a shopping-only assistant — and outgrew that name: as it grows it will help with shopping, forms, reminders and calendar, bill and recharge guidance, yatra planning and email drafting, in the language people actually speak.",
+      "Vaani narrates two-way what it understood, what it is doing, and what it verified — white-box on screen, confirmation before anything important, and never a fake claim of done. That honesty is the product: people trust a companion that shows its work.",
     ],
     how: [
       "I started from the user, not the catalogue: a Hinglish speaker asking out loud. The voice layer understands intent, the backend fetches and grounds real product data, and the assistant explains the comparison in simple spoken language.",
@@ -119,7 +119,7 @@ const DETAIL: Record<string, { role: string; problem: string; story: string[]; h
       "Spoken explanations first, screens second — designed for non-technical users",
       "Cart and purchase actions blocked by design; the assistant advises, the human decides",
     ],
-    impact: "The foundation Saarthi later grew from — from shopping-only assistant to universal companion.",
+    impact: "Currently building — a launchable product and startup in the making: one trusted companion for everyday work, in everyday language.",
   },
   "dam-ai-guardian": {
     role: "Full-stack build — dashboard, API, database, deployment",

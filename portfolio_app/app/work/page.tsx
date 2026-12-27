@@ -3,7 +3,7 @@ import { PageHero, CtaBand } from "@/components/site";
 import { ProjectStack } from "@/components/work";
 import { Particles } from "@/components/fx";
 
-export const metadata: Metadata = { title: "Work — Yash Mishra", description: "Live products built and led by Yash Mishra: MyLAT, E2V Workforce HRMS, Saarthi and DAM AI Guardian. Real screenshots, real users." };
+export const metadata: Metadata = { title: "Work — Yash Mishra", description: "Live products built and led by Yash Mishra: MyLAT, E2V Workforce HRMS, Saarthi, Vaani AI and DAM AI Guardian. Real screenshots, real users." };
 
 export default function WorkPage() {
   return (
