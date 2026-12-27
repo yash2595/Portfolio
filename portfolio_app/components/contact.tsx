@@ -12,7 +12,7 @@ const I = {
 const Svg = ({ d, c = "h-5 w-5" }: { d: string; c?: string }) => <svg viewBox="0 0 24 24" className={`${c} fill-current`} aria-hidden="true"><path d={d} /></svg>;
 
 const TOPICS = ["Job opportunity", "Project work", "Collaboration", "Just saying hi"];
-const OPEN = ["Full Stack Developer roles", "AI Engineer roles", "Project collaborations"];
+const OPEN = ["AI + Full-Stack roles", "Product collaborations", "Freelance projects"];
 
 function Spot({ href, icon, label, value, hue, children }: { href: string; icon: string; label: string; value: string; hue: number; children?: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -98,18 +98,18 @@ export function Contact() {
   return (
     <footer id="sec-contact" className="relative overflow-hidden bg-deep text-white">
       <div className="absolute inset-0"><Particles /><div className="blob left-1/4 top-10 h-96 w-96 bg-brand" /><div className="blob bottom-20 right-0 h-80 w-80 bg-violet-600" style={{ animationDelay: "-6s" }} /></div>
-      <div className="relative border-b border-white/10 py-5 text-white/10"><Marquee items={["Let's build something great", "Full Stack", "AI Engineer", "Open to opportunities"]} /></div>
+      <div className="relative border-b border-white/10 py-5 text-white/10"><Marquee items={["Let's build something great", "AI Engineer", "Full-Stack Developer", "Live products, real users"]} /></div>
 
       <div className="relative mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <div className="rv mb-4 inline-block rounded-full border border-white/20 bg-white/5 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest">09 / Contact</div>
             <h2 className="split text-[clamp(2.4rem,6.5vw,4.8rem)] font-extrabold leading-[1.02] tracking-tight"><Words text="Have something" /><br /><Words text="to" /><Words text="build?" cls="text-shine" /></h2>
-            <p className="rv mt-5 max-w-md text-white/65">Hiring for a full stack or AI role, or have a product idea? Send a message. I read everything.</p>
+            <p className="rv mt-5 max-w-md text-white/65">Hiring for an AI or full-stack role, or have a product idea? Send a message. I read everything.</p>
 
             <div className="rv mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/70">
-              <span className="flex items-center gap-2"><i className="live-dot h-2 w-2 rounded-full bg-green-400" />Open to work</span>
-              <span>India · IST <Clock /></span>
+              <span className="flex items-center gap-2"><i className="live-dot h-2 w-2 rounded-full bg-green-400" />Building live platforms</span>
+              <span>Ghaziabad, India · IST <Clock /></span>
             </div>
             <ul className="rv mt-4 flex flex-wrap gap-2">{OPEN.map((o) => <li key={o} className="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-bold">{o}</li>)}</ul>
 

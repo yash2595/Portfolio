@@ -38,17 +38,17 @@ function Exam() {
 
 function Chat() {
   return (
-    <Browser url="saarthi-mantrasetu.vercel.app">
-      <div className="mb-3 flex items-center gap-2"><span className="grid h-7 w-7 place-items-center rounded-full bg-orange-500 text-xs font-extrabold">ॐ</span><span className="text-xs font-bold">Saarthi AI</span><i className="live-dot ml-1 h-2 w-2 rounded-full bg-green-400" /></div>
+    <Browser url="saarthi · hinglish voice companion">
+      <div className="mb-3 flex items-center gap-2"><span className="grid h-7 w-7 place-items-center rounded-full bg-orange-500 text-xs font-extrabold">S</span><span className="text-xs font-bold">Saarthi AI</span><i className="live-dot ml-1 h-2 w-2 rounded-full bg-green-400" /></div>
       <div className="relative h-[200px] text-xs">
-        <div className="chat-u absolute right-0 top-0 max-w-[80%] rounded-2xl rounded-br-sm bg-orange-500 px-3 py-2">Which puja is good for a new home?</div>
+        <div className="chat-u absolute right-0 top-0 max-w-[80%] rounded-2xl rounded-br-sm bg-orange-500 px-3 py-2">Bhai, kal subah 9 baje meeting set kar de</div>
         <div className="chat-t dot3 absolute left-0 top-14 flex gap-1 rounded-2xl rounded-bl-sm bg-white/10 px-4 py-3"><i className="h-1.5 w-1.5 rounded-full bg-white" /><i className="h-1.5 w-1.5 rounded-full bg-white" /><i className="h-1.5 w-1.5 rounded-full bg-white" /></div>
         <div className="chat-a absolute left-0 top-14 max-w-[85%] space-y-2 rounded-2xl rounded-bl-sm bg-white/10 px-3 py-2">
-          <p>Griha Pravesh puja is the usual choice. Here are the pujas and pandits I can connect you with:</p>
-          <div className="flex gap-2"><span className="rounded-md bg-orange-500/25 px-2 py-1">Griha Pravesh</span><span className="rounded-md bg-orange-500/25 px-2 py-1">Book pandit →</span></div>
+          <p>Samajh gaya — kal subah 9 baje ki meeting. Confirm kar du?</p>
+          <div className="flex gap-2"><span className="rounded-md bg-orange-500/25 px-2 py-1">Haan, confirm</span><span className="rounded-md bg-orange-500/25 px-2 py-1">Time badlo</span></div>
         </div>
       </div>
-      <div className="flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-[11px] text-white/40">Ask Saarthi anything…<span className="blink ml-auto h-3 w-px bg-white" /></div>
+      <div className="flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-[11px] text-white/40">Saarthi se kuch bhi bolo…<span className="blink ml-auto h-3 w-px bg-white" /></div>
     </Browser>
   );
 }
@@ -70,11 +70,11 @@ function Chart() {
 }
 
 function Grid() {
-  const cats = ["Books", "Tools", "Food", "Clothes", "Study"];
+  const cats = ["Attendance", "Tasks", "Leave", "Overtime", "Reports"];
   const [a, setA] = useState(0);
   useEffect(() => { const i = setInterval(() => setA((v) => (v + 1) % cats.length), 1600); return () => clearInterval(i); }, [cats.length]);
   return (
-    <Browser url="raah-setu">
+    <Browser url="hrms.e2vllp.com">
       <div className="flex flex-wrap gap-2">{cats.map((c, i) => <span key={c} className={`rounded-full px-3 py-1 text-[11px] font-bold transition-all duration-500 ${a === i ? "scale-110 bg-violet-500 text-white" : "bg-white/10 text-white/60"}`}>{c}</span>)}</div>
       <div key={a} className="mt-4 grid grid-cols-2 gap-2.5">
         {[0, 1, 2, 3].map((i) => (

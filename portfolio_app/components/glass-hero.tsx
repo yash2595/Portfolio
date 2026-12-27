@@ -15,7 +15,7 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const MASK = "radial-gradient(circle var(--reveal-radius) at var(--reveal-x) var(--reveal-y), black 100%, transparent 100%)";
 const FADE = "[mask-image:linear-gradient(to_bottom,#000_60%,transparent_92%)]";
-const TECH = ["React", "Next.js", "Node.js", "Express", "MongoDB", "MySQL", "Python", "LLMs", "NLP", "AWS", "Vercel", "Playwright"];
+const TECH = ["Laravel", "React", "PHP", "MySQL", "Node.js", "Electron", "Python", "LLMs", "RAG", "Voice AI", "AWS", "Next.js"];
 
 const Pill = ({ children, dark }: { children: React.ReactNode; dark?: boolean }) => (
   <span className={`inline-block rounded-full border px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest ${dark ? "border-white/20 bg-white/5 text-white" : "border-ink/15 bg-white"}`}>{children}</span>
@@ -128,13 +128,13 @@ export default function GlassHero() {
           <Layer src={HERO.base} filter={HERO.baseFilter} />
           <Layer src={HERO.reveal} filter={HERO.revealFilter} style={{ maskImage: MASK, WebkitMaskImage: MASK }} />
           <div className="relative z-10 flex min-h-[100svh] flex-col justify-end px-6 pb-16 md:justify-center md:px-14 md:pb-0">
-            <p className="hero-fade mb-5 flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-brand"><i className="live-dot h-2 w-2 rounded-full bg-green-500" />Open to work · {P.roleA} &amp; {P.roleB}</p>
+            <p className="hero-fade mb-5 flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-brand"><i className="live-dot h-2 w-2 rounded-full bg-green-500" />{P.roleA} &amp; {P.roleB} · Live products, real users</p>
             <h1 className="text-[clamp(2.8rem,10vw,6.8rem)] font-extrabold leading-[0.95] tracking-tight">
               {["Building", "Beyond"].map((w) => <span key={w} className="block overflow-hidden pb-2"><span className="hl block">{w}</span></span>)}
               <span className="block overflow-hidden pb-2"><span className="hl text-shine block">Possible.</span></span>
             </h1>
             <p className="hero-fade mt-6 h-8 font-mono text-lg font-bold text-ink md:text-xl"><span className="text-brand">&gt; </span><Scramble words={ROLES} /></p>
-            <p className="hero-fade mt-3 max-w-sm text-base text-ink/70">I'm Yash. I ship React, Node.js and MongoDB products with AI at the core. Move your cursor (or drag) over the portrait.</p>
+            <p className="hero-fade mt-3 max-w-sm text-base text-ink/70">I'm Yash. I build and lead live platforms — MyLAT with 1,000+ users and an enterprise HRMS — and AI products like Saarthi, a Hinglish voice companion. Move your cursor (or drag) over the portrait.</p>
             <div className="hero-fade mt-8 flex flex-wrap gap-3">
               <Magnetic><a href="#sec-showcase" className="block rounded-full bg-ink px-6 py-3 text-sm font-bold text-white transition hover:bg-brand">See my work</a></Magnetic>
               <Magnetic><a href="#sec-contact" className="block rounded-full border border-ink/20 bg-white/70 px-6 py-3 text-sm font-bold backdrop-blur">Get in touch</a></Magnetic>
@@ -153,7 +153,7 @@ export default function GlassHero() {
           <div className="space-y-6">
             <div className="rv"><Pill>01 / About</Pill></div>
             <h2 className="rv text-4xl font-extrabold leading-tight md:text-5xl">Clean code on both sides of the <span className="text-shine">API</span>.</h2>
-            <p className="rv leading-relaxed text-ink/70">I'm a B.Tech CSE student at IMS Engineering College, Ghaziabad, working as a full stack developer and AI engineer. I design RESTful APIs, integrate databases, and build LLM-powered products, shipping production-ready apps from frontend to backend.</p>
+            <p className="rv leading-relaxed text-ink/70">I'm a B.Tech Computer Engineering student at IMS Engineering College, Ghaziabad (2023–2027), working as an AI + full-stack developer. I design the database, build the API and the interface, wire in the AI — and ship production platforms that real people use every day.</p>
             <div className="rv grid grid-cols-2 gap-3">
               {FACTS.map(([k, v]) => (
                 <div key={k} className="rounded-2xl border border-ink/10 bg-white p-4 transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-md">
@@ -171,16 +171,16 @@ export default function GlassHero() {
           <div className="relative mx-auto max-w-6xl px-6">
             <div className="rv mb-4"><Pill dark>02 / Selected work</Pill></div>
             <h2 className="split mb-4 max-w-2xl text-4xl font-extrabold leading-tight md:text-5xl"><Words text="Products people can" /><Words text="actually use." cls="text-shine" /></h2>
-            <p className="rv mb-14 max-w-xl text-white/60">Four projects. Two are live products you can open right now. Scroll and each one stacks on top of the last.</p>
+            <p className="rv mb-14 max-w-xl text-white/60">Five projects. MyLAT and the HRMS are live in production right now. Scroll and each one stacks on top of the last.</p>
             <ProjectStack />
           </div>
         </section>
 
         {/* Journey */}
         <section id="sec-journey" className="mx-auto max-w-5xl px-6 py-28">
-          <div className="rv mb-4"><Pill>03 / Internships</Pill></div>
-          <h2 className="split mb-4 text-4xl font-extrabold leading-tight md:text-5xl"><Words text="Four internships," /><Words text="one direction." cls="text-shine" /></h2>
-          <p className="rv mb-12 max-w-xl text-ink/60">Pick any internship on the timeline to see what I did there. Newest first.</p>
+          <div className="rv mb-4"><Pill>03 / Journey</Pill></div>
+          <h2 className="split mb-4 text-4xl font-extrabold leading-tight md:text-5xl"><Words text="Internships to" /><Words text="live platforms." cls="text-shine" /></h2>
+          <p className="rv mb-12 max-w-xl text-ink/60">Pick any stop on the timeline to see what I did there. Newest first.</p>
           <Journey />
         </section>
 
@@ -190,7 +190,7 @@ export default function GlassHero() {
           <div className="relative mx-auto max-w-6xl px-6">
             <div className="rv mb-4"><Pill dark>04 / Tech stack</Pill></div>
             <h2 className="split mb-14 max-w-2xl text-4xl font-extrabold leading-tight md:text-5xl"><Words text="Everything I" /><Words text="build with." cls="text-shine" /></h2>
-            <p className="rv -mt-8 mb-14 max-w-xl text-white/60">Two roles, one stack: full stack development on the web and AI engineering on top of it.</p>
+            <p className="rv -mt-8 mb-14 max-w-xl text-white/60">One stack, end to end: full-stack platforms on the web and desktop, with AI engineering on top.</p>
             <TechStack />
           </div>
         </section>
