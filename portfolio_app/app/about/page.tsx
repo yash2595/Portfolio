@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/link";
 import { PageHero, Pill, Stats, CtaBand } from "@/components/site";
 import { Beyond, Faq } from "@/components/more";
 import { HERO, FACTS } from "@/lib/data";

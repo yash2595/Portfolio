@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { PROJECTS, JOURNEY, JOURNEY_SPAN, JOURNEY_NOW, type Project } from "@/lib/data";
-import Link from "next/link";
+import Link from "@/components/link";
 
 const Browser = ({ url, children }: { url: string; children: React.ReactNode }) => (
   <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#0a0f1d] shadow-[0_30px_80px_rgba(0,0,0,.5)]">

@@ -5,7 +5,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import Lenis from "lenis";
 import { P, HERO, ROLES, FACTS } from "@/lib/data";
-import Link from "next/link";
+import Link from "@/components/link";
 import { Stats, FeaturedWork, SaarthiHighlight, ServicesGrid, CtaBand, Pill } from "@/components/site";
 import { Magnetic, Scramble, Marquee } from "@/components/fx";
 

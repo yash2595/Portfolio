@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { P, NAV } from "@/lib/data";
 import { Magnetic, Marquee, Particles, Words } from "@/components/fx";
-import Link from "next/link";
+import Link from "@/components/link";
 
 const I = {
   mail: "M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z",
